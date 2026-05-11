@@ -1,0 +1,26 @@
+.env
+.env.*
+!.env.example
+
+# Google Cloud / service account credentials
+service-account*.json
+credentials*.json
+google-credentials*.json
+*-credentials.json
+*-service-account.json
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+venv/
+.venv/
+
+# Logs and runtime files
+*.log
+logs/
+
+# macOS
+.DS_Store

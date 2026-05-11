@@ -1,0 +1,19 @@
+[Unit]
+Description=Marketing Bot
+After=network.target
+
+[Service]
+Type=simple
+User=app-user
+Group=app-user
+WorkingDirectory=/opt/marketing-bot
+EnvironmentFile=/opt/marketing-bot/.env
+ExecStart=/opt/marketing-bot/venv/bin/python bot.py
+Restart=always
+RestartSec=10
+
+StandardOutput=append:/var/log/marketing-bot/bot.log
+StandardError=append:/var/log/marketing-bot/error.log
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,11 @@
+[Unit]
+Description=Marketing Daily Report Bot Timer
+Requires=marketing-bot.service
+
+[Timer]
+# Запуск в 09:00 по Бишкеку (UTC+6 = 03:00 UTC)
+OnCalendar=*-*-* 03:00:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target
